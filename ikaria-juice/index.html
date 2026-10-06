@@ -193,6 +193,79 @@
             color: #475569;
             margin-bottom: 20px;
         }
+        /* Video VSL Teaser Container */
+        .video-teaser-wrap {
+            margin: 28px 0;
+            text-align: center;
+        }
+        .video-frame {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 14px 35px rgba(15, 23, 42, 0.15);
+            background: #0f172a;
+            display: block;
+            text-decoration: none;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .video-frame:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
+        }
+        .video-frame img {
+            width: 100%;
+            height: auto;
+            max-height: 440px;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.85);
+            transition: filter 0.25s ease;
+        }
+        .video-frame:hover img {
+            filter: brightness(0.96);
+        }
+        .play-btn-circle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 82px;
+            height: 82px;
+            background: rgba(22, 163, 74, 0.94);
+            backdrop-filter: blur(8px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 32px rgba(22, 163, 74, 0.55);
+            transition: all 0.25s ease;
+            color: #ffffff;
+        }
+        .video-frame:hover .play-btn-circle {
+            transform: translate(-50%, -50%) scale(1.12);
+            background: #15803d;
+        }
+        .video-badge {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(15, 23, 42, 0.88);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 800;
+            padding: 8px 22px;
+            border-radius: 50px;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        .video-caption {
+            font-size: 13px !important;
+            color: #64748b !important;
+            margin-top: 10px !important;
+            font-style: italic;
+        }
         /* CTA Button Section */
         .cta-container {
             background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
@@ -713,8 +786,15 @@
                 <span><strong id="live-readers">43</strong> people reading this wellness protocol right now</span>
             </div>
 
-            <div class="hero-img-wrap">
-                <img src="https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=1200&h=700&fit=crop&q=80" alt="Ikaria Lean Belly Juice — The Blue Zone Ritual">
+            <div class="video-teaser-wrap">
+                <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="video-frame" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=1200&h=700&fit=crop&q=80" alt="Ikaria Lean Belly Juice — The Blue Zone Ritual Official Presentation">
+                    <div class="play-btn-circle">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="38" height="38" style="margin-left: 4px;"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div class="video-badge">▶ Watch Official Presentation (Free Video)</div>
+                </a>
+                <p class="video-caption">💡 Click above to watch the short presentation revealing the clinical research & routine details.</p>
             </div>
 
             <p class="subheadline">Inspired by the famed Greek island of Ikaria where people routinely live past 90. A potent morning juice blend designed to dissolve stubborn fat stores.</p>
@@ -733,17 +813,17 @@
             <p>Scientists recently identified toxic lipid compounds called ceramides as a hidden culprit behind slow metabolism. Ikaria Lean Belly Juice combines resveratrol, milk thistle, fucoxanthin, and epigallocatechin gallate to flush these compounds and promote natural digestion.</p>
 
             <div class="cta-container">
-                <h3>Ready to Experience the Difference?</h3>
-                <p>Access the official manufacturer portal to claim special direct pricing and multi-bottle discounts.</p>
+                <h3>Watch The Official Clinical Breakdown</h3>
+                <p>Discover the step-by-step science behind this natural morning protocol.</p>
                 <div class="trust-badge-row">
-                    <span class="trust-badge">🛡️ Official Direct Link</span>
+                    <span class="trust-badge">🛡️ Official Direct Portal</span>
                     <span class="trust-badge">🔒 256-Bit SSL Encrypted</span>
                     <span class="trust-badge">⚡ 60-Day Full Refund</span>
                 </div>
-                <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="btn-primary">
-                    Check Official Availability & Claim Discount ➔
+                <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="btn-primary" target="_blank">
+                    ▶ Watch The Free Video Presentation ➔
                 </a>
-                <span class="guarantee-note">🔒 Backed by a 100% 60-Day Satisfaction Money-Back Guarantee</span>
+                <span class="guarantee-note">🔒 Backed by an Unconditional 100% 60-Day Satisfaction Money-Back Guarantee</span>
             </div>
 
             <h3 style="font-size: 22px; font-weight: 800; margin-top: 35px; margin-bottom: 15px;">Why Thousands Choose This Protocol</h3>
@@ -824,12 +904,12 @@
                 <h3>Get Started with the Official Protocol</h3>
                 <p>Limited batch manufacturing ensures maximum ingredient freshness. Check today's stock availability below.</p>
                 <div class="trust-badge-row">
-                    <span class="trust-badge">🛡️ Official Direct Link</span>
+                    <span class="trust-badge">🛡️ Official Direct Portal</span>
                     <span class="trust-badge">🔒 256-Bit SSL Encrypted</span>
                     <span class="trust-badge">⚡ 60-Day Full Refund</span>
                 </div>
-                <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="btn-primary">
-                    Visit The Official Supplier Portal ➔
+                <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="btn-primary" target="_blank">
+                    Check Official Availability & Claim 60-Day Guarantee ➔
                 </a>
                 <span class="guarantee-note">🛡️ Instant Secure Checkout • Protected by ClickBank's Buyer Policy</span>
             </div>
@@ -848,7 +928,7 @@
             <span class="sticky-title">Ikaria Lean Belly Juice — The Blue Zone Ritual</span>
             <span class="sticky-sub">⚡ Special Discount Available</span>
         </div>
-        <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="sticky-btn">
+        <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="sticky-btn" target="_blank">
             Claim Discount ➔
         </a>
     </aside>
@@ -859,33 +939,11 @@
         <div class="exit-modal-box">
             <button class="exit-close-btn" onclick="closeExitModal()" aria-label="Close dialog">×</button>
             <span class="exit-badge">🌿 Before You Go</span>
-            <h3 id="exit-modal-title">Looking for Other Natural Solutions?</h3>
-            <p>Explore all 7 evidence-based morning rituals, liver cleanses & metabolic guides in our central Wellness Hub.</p>
+            <h3 id="exit-modal-title">Watch The Quick 2-Minute Presentation?</h3>
+            <p>Before closing, see how this natural morning routine works and verify if direct supply discounts are still active.</p>
             
-            <div class="exit-recommendations">
-                
-                    <a href="https://piyushkk1997.github.io/smoothie-diet/" class="exit-rec-item">
-                        <span class="exit-rec-icon">✨</span>
-                        <div class="exit-rec-text">
-                            <span class="exit-rec-title">The 21-Day Smoothie Diet Protocol</span>
-                            <span class="exit-rec-sub">🌿 21-Day Cleanse Protocol</span>
-                        </div>
-                        <span class="exit-rec-arrow">➔</span>
-                    </a>
-                
-                    <a href="https://piyushkk1997.github.io/java-burn/" class="exit-rec-item">
-                        <span class="exit-rec-icon">✨</span>
-                        <div class="exit-rec-text">
-                            <span class="exit-rec-title">Java Burn — 10-Second Morning Coffee Ritual</span>
-                            <span class="exit-rec-sub">☕ Morning Coffee Ritual</span>
-                        </div>
-                        <span class="exit-rec-arrow">➔</span>
-                    </a>
-                
-            </div>
-
             <div class="exit-actions">
-                <a href="https://piyushkk1997.github.io/" class="exit-btn-primary">Browse All 7 Wellness Rituals ➔</a>
+                <a href="https://e0062gntznsqgtben9x4od1r9c.hop.clickbank.net" rel="nofollow sponsored" class="exit-btn-primary" target="_blank">▶ Watch Free Presentation Online ➔</a>
                 <button type="button" onclick="closeExitModal()" class="exit-btn-secondary">Stay on This Page</button>
             </div>
         </div>
